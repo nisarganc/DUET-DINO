@@ -66,7 +66,7 @@ mpc_args:
   momentum_std: 0.75
   momentum_std_rot: 0.75
   momentum_std_gripper: 0.75
-  maxnorm: 0.07 # max xyz delta per step, also initial xyz std
+  maxnorm: 0.05 # max xyz delta per step, also initial xyz std
   maxrotnorm: 0.20 # max euler delta per step, also initial rot std
   maxgrippernorm: 0.50 # max gripper delta per step, also initial gripper std
 
