@@ -158,6 +158,8 @@ def cem(
     prev_action=None,
     generator=None,
     relative_loss_eps=1e-6,
+    clip_scale_xyz=1.0,
+    clip_scale_rot=1.0,
 ):
 
     def sample_action_traj():
@@ -173,18 +175,13 @@ def cem(
             )
 
             action_samples[:, :3] = torch.clip(action_samples[:, :3], 
-                min=-maxnorm, 
-                max=maxnorm,
+                min=-clip_scale_xyz * maxnorm,
+                max=clip_scale_xyz * maxnorm,
             )
             action_samples[:, 3:6] = torch.clip(
                 action_samples[:, 3:6],
-                min=-maxrotnorm,
-                max=maxrotnorm,
-            )
-            action_samples[:, -1:] = torch.clip(
-                action_samples[:, -1:],
-                min=-maxgrippernorm,
-                max=maxgrippernorm,
+                min=-clip_scale_rot * maxrotnorm,
+                max=clip_scale_rot * maxrotnorm,
             )
 
             for ax in axis.keys():

@@ -250,6 +250,8 @@ class DUETDINOPolicy:
                 "maxnorm": cfgs_mpc_args.get("maxnorm", 0.075),
                 "maxrotnorm": cfgs_mpc_args.get("maxrotnorm", 0.314),
                 "maxgrippernorm": cfgs_mpc_args.get("maxgrippernorm", 0.75),
+                "clip_scale_xyz": cfgs_mpc_args.get("clip_scale_xyz", 1.0),
+                "clip_scale_rot": cfgs_mpc_args.get("clip_scale_rot", 1.0),
                 "warm_starting": cfgs_exp_args.get("warm-starting", False),
             },
             normalize_reps=True,
