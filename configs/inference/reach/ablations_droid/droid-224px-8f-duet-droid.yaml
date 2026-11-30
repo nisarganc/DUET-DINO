@@ -67,7 +67,6 @@ mpc_args:
   momentum_std_gripper: 0.75
   maxnorm: 0.05 # initial xyz sampling std (m per axis)
   maxrotnorm: 0.20 # initial Euler sampling std (rad per axis)
-  maxgrippernorm: 0.5 # retained for compatibility; gripper std is 1.0 and samples are unclipped
   clip_scale_xyz: 1.5 # xyz bound = scale * maxnorm (per axis)
   clip_scale_rot: 1.0 # Euler bound = scale * maxrotnorm (per axis)
 

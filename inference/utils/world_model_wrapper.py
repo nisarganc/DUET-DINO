@@ -36,7 +36,6 @@ class WorldModel(object):
             "momentum_std_gripper": 0.15,
             "maxnorm": 0.05,
             "maxrotnorm": 0.314,
-            "maxgrippernorm": 0.05,
             "warm_starting": False
         },
         normalize_reps=True,

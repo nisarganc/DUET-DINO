@@ -153,7 +153,6 @@ def cem(
     elite_temperature=0.25,
     maxnorm=0.05,
     maxrotnorm=0.314,
-    maxgrippernorm=0.75,
     axis={},
     warm_starting=False,
     prev_action=None,
@@ -408,7 +407,7 @@ def cem(
             torch.ones(
                 (rollout, 1),
                 device=context_frame["side"].device,
-            ) # * maxgrippernorm,
+            )
         ],
         dim=-1,
     )
