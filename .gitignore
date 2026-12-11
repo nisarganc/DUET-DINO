@@ -1,0 +1,11 @@
+*.pyc
+.duet-dino/
+
+wandb/
+checkpoints/*
+output/*
+configs/train/
+configs/inference/angledpickup/
+configs/inference/angledreach/
+configs/inference/hw-angledpickup/
+configs/inference/reach/
